@@ -2,7 +2,7 @@
 
 ## Reporting a vulnerability
 
-Please open an issue at https://github.com/ShriyaP1966/Vayuwise-submission/issues with the title prefix
+Please open an issue at https://github.com/ShriyaP1966/Vayuwise/issues with the title prefix
 `[security]`. Describe what you found and how to reproduce it, but leave out working exploit
 details or anything sensitive; we will follow up in the issue. Please do not test against the
 live site in ways that degrade it for others (load tests, scanning at volume).
